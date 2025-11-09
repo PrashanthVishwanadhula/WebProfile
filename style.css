@@ -1,0 +1,275 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;1,300&display=swap');
+
+*{
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* rough */
+
+/* rough Ended*/
+
+
+
+
+/* Basic styling */
+
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 1.2rem;
+}
+
+.icon{
+     height: 25px;
+    width: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.insta {
+   
+    color: white;
+    background-color: #DF3469;
+}
+.facebook {
+    color: white;
+    background-color: #486AAB;
+}
+
+.github {
+    color: white;
+    background-color: #DF3469;
+}
+
+.youtube{
+    color: white;
+    background-color: #FF0000;
+}
+
+.gap-1{
+    gap: 0.9rem;
+}
+
+.gap-2{
+    gap: 0.8rem;
+}
+
+.flex{
+    display: flex;
+    align-items: center;
+}
+
+.border-radius{
+    border-radius: 50%;
+}
+
+.font{
+    font-size: medium;
+    font-weight: normal;
+    position: absolute;
+}
+/* Basic styling ended */
+
+.background{
+    height: 100vh;
+    width: 100vw;
+    background-color: #F4F4F4;
+    position: absolute;
+}
+
+.body
+{
+    height: 24rem;
+    width: 20rem;
+    /* background-color: aqua; */
+    box-shadow: 0px 8px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-radius: 2rem;
+}
+
+.upper{
+    background-color: #3F72EA;
+    height: 150px;
+    width: 100%;
+    border-radius: 2rem 2rem 0rem 0rem;
+}
+
+.lower{
+    height: calc(100%-150px);
+    width: 100%;
+    
+}
+.image-container{
+    height: 9rem;
+    width: 9rem;
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-radius: 50%;
+    background-color: rgb(34, 0, 255);
+    padding:2px;
+}
+.img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    background-color: azure;
+    border: 2px solid white;
+}
+
+
+.text{
+    height: 3.5rem;
+    
+}
+
+.name1{
+    top: 10.5rem;
+    left: 3.9rem;
+}
+.job{
+     top: 11.4rem;
+    left: 6.1rem;
+}
+
+.socialMedia{
+    height: 3rem;
+    width: 100%;
+}
+
+.bg{
+    font-size: 15px;
+}
+
+.social-icons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+
+}
+
+.btns{
+   
+    height: 2.3rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    font-size: .8rem;
+    color: white;
+    /* background-color: aquamarine; */
+}
+
+.sub{
+    height: 1.7rem;
+  background-color:   #3F72EA;
+    border-radius: .6rem;
+    
+    padding: 2px;
+    width: 6rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+.msg{
+    height: 1.7rem;
+    background-color:   #3F72EA;
+   border-radius: .6rem;
+   padding: 2px;
+   width: 6rem;
+   display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all .2s ease-in-out;
+}
+
+
+.sub:hover{
+    background-color: #2f5abf;
+}
+
+.msg:hover{
+     background-color: #2f5abf;
+}
+/* Reaction styling */
+
+
+
+.reaction{
+    margin-top: .5rem;
+    height: 2rem;
+    
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+/* .likes{
+    background-color: chocolate;
+}
+
+.comments{
+    background-color: chartreuse;
+}
+
+.shares{
+    background-color: #77cdde;
+} */
+
+
+.border-right{
+    border-right: 2px solid #e7e7e7;
+    padding-right: 9px;
+    
+}
+.border-right:last-child{
+    border: none;
+}
+
+.reaction-icon{
+    font-size: .8rem;
+    font-weight: normal;
+}
+
+.heart {
+    color: rgb(0, 0, 0);
+    transition: all 0.2s ease-in-out;
+}
+
+.heart:hover{
+    color: red;
+} 
+
+
+
+.comments1 {
+    color: rgb(0, 0, 0);
+    transition: all 0.2s ease-in-out;
+}
+
+.comments1:hover{
+    color: red;
+} 
+
+
+.share1 {
+    color: rgb(0, 0, 0);
+    transition: all 0.2s ease-in-out;
+}
+
+.share1:hover{
+    color: red;
+} 
+/* Reaction styling ended*/
